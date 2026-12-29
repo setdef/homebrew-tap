@@ -7,6 +7,7 @@ class Fledge < Formula
 
   on_macos do
     depends_on arch: :arm64
+    depends_on macos: :tahoe
 
     on_arm do
       url "https://github.com/setdef/Fledge/releases/download/v0.36.0/fledge-arm64-darwin.tar.gz"
