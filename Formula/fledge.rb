@@ -1,8 +1,8 @@
 class Fledge < Formula
   desc "Packages software written in Ruby so that people can run it without installing"
   homepage "https://github.com/setdef/Fledge"
-  url "https://github.com/setdef/Fledge/releases/download/v0.37.7/fledge-aarch64-linux.tar.gz"
-  sha256 "f0a5383740001556bd66b345493fc3914338f3ed70efb268af22575aa0c88897"
+  url "https://github.com/setdef/Fledge/releases/download/v0.37.8/fledge-aarch64-linux.tar.gz"
+  sha256 "29baa1b65b3f7fb8dd7f32802b0594cc02bf1ad04e50647cec3d6a0d1ba8db93"
   license "MIT"
 
   on_macos do
@@ -10,15 +10,15 @@ class Fledge < Formula
     depends_on macos: :tahoe
 
     on_arm do
-      url "https://github.com/setdef/Fledge/releases/download/v0.37.7/fledge-arm64-darwin.tar.gz"
-      sha256 "961cc3158fe18a7d262f27cbbd547a8c32b08fe3b721e604e85402f40b04d895"
+      url "https://github.com/setdef/Fledge/releases/download/v0.37.8/fledge-arm64-darwin.tar.gz"
+      sha256 "c4a3736da59e0aeba7d08c0fd444f9dd4de31c60b39898233e386ee39b1c2110"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/setdef/Fledge/releases/download/v0.37.7/fledge-x86_64-linux.tar.gz"
-      sha256 "ea6f6ed267c7f77beaea9c78b643250b99926b7b4aa4b52240d9190afd6f94f9"
+      url "https://github.com/setdef/Fledge/releases/download/v0.37.8/fledge-x86_64-linux.tar.gz"
+      sha256 "1125338f6c54e9f2dc253a92b552e2a23eff7438603c139f11215f0a7e1cc3d1"
     end
   end
 
